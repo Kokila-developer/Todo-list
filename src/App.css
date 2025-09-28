@@ -1,12 +1,11 @@
-/* Root App Styles */
-/* Full page gradient */
+
 html, body, #root {
   margin: 0;
   padding: 0;
   min-height: 100vh;
-  display: flex;                  /* flex container */
-  justify-content: center;        /* horizontal center */
-  align-items: center;            /* vertical center */
+  display: flex;                  
+  justify-content: center;        
+  align-items: center;           
   background: linear-gradient(135deg, #667eea, #764ba2);
   background-attachment: fixed;
   font-family: "Segoe UI", sans-serif;
@@ -250,3 +249,49 @@ html, body, #root {
 }
 .edit-form button:first-of-type { background:#0072ff; color:#fff; }
 .edit-form button:last-of-type { background:#ff4d4d; color:#fff; }
+/* Footer Styles */
+.app-footer {
+  margin-top: 30px;
+  padding: 15px 20px;
+  border-top: 1px solid rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  color: var(--muted, #444);
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 0 0 12px 12px;
+}
+
+/* Footer link */
+.app-footer a {
+  text-decoration: none;
+  color: var(--accent, #0072ff);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+.app-footer a:hover {
+  color: #0056b3;
+}
+
+/* Dark Mode Footer */
+.app.dark .app-footer {
+  background: rgba(15, 23, 36, 0.85);
+  border-top: 1px solid rgba(255,255,255,0.1);
+  color: #ddd;
+}
+.app.dark .app-footer a {
+  color: #66a6ff;
+}
+.app.dark .app-footer a:hover {
+  color: #89f7fe;
+}
+
+/* Responsive Footer */
+@media (max-width: 600px) {
+  .app-footer {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}

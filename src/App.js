@@ -1,6 +1,7 @@
 import React, { useState, useRef, useMemo, useEffect, useCallback } from "react";
 import { ThemeProvider, useTheme } from "./context/ThemeContext";
 import { useTodos } from "./hooks/useTodos";
+import Footer from "./components/Footer";
 
 import AddTodoForm from "./components/AddTodoForm";
 import TodoItem from "./components/TodoItem";
@@ -123,7 +124,9 @@ const AppContent = () => {
           )}
         </section>
       </main>
-
+    <footer>
+        <Footer />
+      </footer>
     </div>
   );
 };
