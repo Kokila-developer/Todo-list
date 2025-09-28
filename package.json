@@ -1,8 +1,8 @@
 {
   "name": "todo-list",
-  "homepage": "https://kokila-developer.github.io/Todo-list/",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://kokila-developer.github.io/Todo-List-App",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.8.0",
@@ -14,7 +14,7 @@
     "react-scripts": "5.0.1",
     "web-vitals": "^2.1.4"
   },
- "scripts": {
+  "scripts": {
   "start": "react-scripts start",
   "build": "react-scripts build",
   "test": "react-scripts test",
@@ -22,7 +22,6 @@
   "predeploy": "npm run build",
   "deploy": "gh-pages -d build"
 },
-
   "eslintConfig": {
     "extends": [
       "react-app",
