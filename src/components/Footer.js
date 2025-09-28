@@ -14,7 +14,7 @@ const Footer = () => {
   </a> 
   {" | "}
   <a 
-    href="https://cheerful-pony-f70829.netlify.app" 
+    href="lighthearted-sherbet-128249.netlify.app" 
     target="_blank" 
     rel="noopener noreferrer"
   >
