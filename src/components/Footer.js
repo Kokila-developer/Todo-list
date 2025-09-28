@@ -3,25 +3,16 @@ import React from "react";
 const Footer = () => {
   return (
     <footer className="app-footer">
-      <div>© {new Date().getFullYear()} Developed by <strong>Kokila J</strong></div>
-     <p>
-  <a 
-    href="https://github.com/Kokila-developer/Todo-List-App" 
-    target="_blank" 
-    rel="noopener noreferrer"
-  >
-    GitHub Repo
-  </a> 
-  {" | "}
-  <a 
-    href="lighthearted-sherbet-128249.netlify.app" 
-    target="_blank" 
-    rel="noopener noreferrer"
-  >
-    Live Demo
-  </a>
-</p>
-
+      <p>© {new Date().getFullYear()} Developed by <strong>Kokila J</strong></p>
+      <p>
+        <a 
+          href="https://github.com/Kokila-developer/Todo-List" 
+          target="_blank" 
+          rel="noopener noreferrer"
+        >
+          GitHub Repo
+        </a>
+      </p>
     </footer>
   );
 };
